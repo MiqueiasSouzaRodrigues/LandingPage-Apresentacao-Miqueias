@@ -59,21 +59,21 @@ const Index = () => {
           <div className="text-center lg:text-left space-y-6 animate-fade-in">
             <div className="space-y-2">
               <h1 className="text-5xl lg:text-6xl font-bold text-gray-900">
-                Hi, I'm{' '}
+                Olá, eu sou{' '}
                 <span className="text-blue-600 relative">
                   {typedText}
                   <span className="animate-pulse">|</span>
                 </span>
               </h1>
-              <p className="text-xl text-gray-600">21 years old</p>
+              <p className="text-xl text-gray-600">21 anos</p>
             </div>
             <div className="space-y-4">
               <p className="text-2xl text-gray-700 font-medium">
-                Software Engineering Student
+                Estudante de Engenharia de Software
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
-                Passionate about creating innovative solutions and learning cutting-edge technologies.
-                Currently specializing in{' '}
+                Apaixonado por criar soluções inovadoras e aprender tecnologias de ponta.
+                Atualmente me especializando em{' '}
                 <span className="font-semibold text-blue-600 transition-all duration-500">
                   {skills[currentSkill]}
                 </span>
@@ -84,13 +84,13 @@ const Index = () => {
                 href="#contact" 
                 className="bg-blue-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-blue-700 transition-all duration-300 hover:scale-105 hover:shadow-lg"
               >
-                Get In Touch
+                Entre em Contato
               </a>
               <a 
                 href="#about" 
                 className="border-2 border-gray-300 text-gray-700 px-8 py-3 rounded-lg font-medium hover:border-blue-600 hover:text-blue-600 transition-all duration-300"
               >
-                Learn More
+                Saiba Mais
               </a>
             </div>
           </div>
@@ -111,48 +111,48 @@ const Index = () => {
       <section id="about" className="py-20 px-4 bg-white">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-4xl font-bold text-center mb-16 text-gray-900">
-            Academic Background
+            Formação Acadêmica
           </h2>
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <div className="bg-gradient-to-r from-blue-50 to-purple-50 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
                 <div className="flex items-center mb-4">
                   <Calendar className="text-blue-600 mr-3" size={24} />
-                  <h3 className="text-xl font-semibold text-gray-900">Current Studies</h3>
+                  <h3 className="text-xl font-semibold text-gray-900">Estudos Atuais</h3>
                 </div>
                 <p className="text-gray-700 leading-relaxed">
-                  Bachelor of Software Engineering at University of Technology
+                  Bacharelado em Engenharia de Software na Universidade de Tecnologia
                 </p>
-                <p className="text-sm text-gray-500 mt-2">2022 - 2026 (Expected)</p>
+                <p className="text-sm text-gray-500 mt-2">2022 - 2026 (Previsão)</p>
               </div>
               <div className="bg-gradient-to-r from-green-50 to-blue-50 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Key Achievements</h3>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Principais Conquistas</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-center">
                     <Check className="text-green-600 mr-2" size={16} />
-                    Dean's List for Academic Excellence
+                    Lista de Honra por Excelência Acadêmica
                   </li>
                   <li className="flex items-center">
                     <Check className="text-green-600 mr-2" size={16} />
-                    President of Programming Club
+                    Presidente do Clube de Programação
                   </li>
                   <li className="flex items-center">
                     <Check className="text-green-600 mr-2" size={16} />
-                    Hackathon Winner 2023
+                    Vencedor do Hackathon 2023
                   </li>
                 </ul>
               </div>
             </div>
             <div className="space-y-6">
-              <h3 className="text-2xl font-semibold text-gray-900 mb-6">Core Subjects</h3>
+              <h3 className="text-2xl font-semibold text-gray-900 mb-6">Disciplinas Principais</h3>
               <div className="grid grid-cols-1 gap-4">
                 {[
-                  'Data Structures & Algorithms',
-                  'Object-Oriented Programming',
-                  'Database Management Systems',
-                  'Software Engineering Principles',
-                  'Web Development Technologies',
-                  'Computer Networks'
+                  'Estruturas de Dados e Algoritmos',
+                  'Programação Orientada a Objetos',
+                  'Sistemas de Gerenciamento de Banco de Dados',
+                  'Princípios de Engenharia de Software',
+                  'Tecnologias de Desenvolvimento Web',
+                  'Redes de Computadores'
                 ].map((subject, index) => (
                   <div 
                     key={index}
@@ -172,7 +172,7 @@ const Index = () => {
       <section className="py-20 px-4 bg-gradient-to-br from-gray-50 to-blue-50">
         <div className="container mx-auto max-w-6xl">
           <h2 className="text-4xl font-bold text-center mb-16 text-gray-900">
-            Technical Skills
+            Habilidades Técnicas
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
@@ -210,17 +210,17 @@ const Index = () => {
       <section id="contact" className="py-20 px-4 bg-white">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-4xl font-bold text-center mb-16 text-gray-900">
-            Get In Touch
+            Entre em Contato
           </h2>
           <div className="grid md:grid-cols-2 gap-12">
             <div className="space-y-8">
               <div>
                 <h3 className="text-2xl font-semibold text-gray-900 mb-6">
-                  Let's Connect
+                  Vamos Nos Conectar
                 </h3>
                 <p className="text-gray-600 leading-relaxed mb-8">
-                  I'm always excited to discuss new opportunities, collaborate on projects, 
-                  or simply chat about technology and software development.
+                  Estou sempre animado para discutir novas oportunidades, colaborar em projetos 
+                  ou simplesmente conversar sobre tecnologia e desenvolvimento de software.
                 </p>
               </div>
               <div className="space-y-4">
@@ -234,8 +234,8 @@ const Index = () => {
                 <div className="flex items-center space-x-4 p-4 bg-gray-50 rounded-lg hover:bg-blue-50 transition-colors duration-300">
                   <Phone className="text-blue-600" size={24} />
                   <div>
-                    <p className="font-medium text-gray-900">Phone</p>
-                    <p className="text-gray-600">+1 (555) 123-4567</p>
+                    <p className="font-medium text-gray-900">Telefone</p>
+                    <p className="text-gray-600">+55 (11) 99999-9999</p>
                   </div>
                 </div>
               </div>
@@ -244,7 +244,7 @@ const Index = () => {
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                    Your Name
+                    Seu Nome
                   </label>
                   <input
                     type="text"
@@ -254,12 +254,12 @@ const Index = () => {
                     onChange={handleInputChange}
                     required
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300"
-                    placeholder="Enter your name"
+                    placeholder="Digite seu nome"
                   />
                 </div>
                 <div>
                   <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                    Email Address
+                    Endereço de Email
                   </label>
                   <input
                     type="email"
@@ -269,12 +269,12 @@ const Index = () => {
                     onChange={handleInputChange}
                     required
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300"
-                    placeholder="Enter your email"
+                    placeholder="Digite seu email"
                   />
                 </div>
                 <div>
                   <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
-                    Message
+                    Mensagem
                   </label>
                   <textarea
                     id="message"
@@ -284,7 +284,7 @@ const Index = () => {
                     required
                     rows={5}
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all duration-300 resize-none"
-                    placeholder="Tell me about your project or just say hello!"
+                    placeholder="Conte-me sobre seu projeto ou apenas diga olá!"
                   ></textarea>
                 </div>
                 <button
@@ -296,7 +296,7 @@ const Index = () => {
                       : 'bg-blue-600 text-white hover:bg-blue-700 hover:scale-105'
                   }`}
                 >
-                  {isSubmitted ? 'Message Sent!' : 'Send Message'}
+                  {isSubmitted ? 'Mensagem Enviada!' : 'Enviar Mensagem'}
                 </button>
               </form>
             </div>
@@ -308,7 +308,7 @@ const Index = () => {
       <footer className="bg-gray-900 text-white py-8 px-4">
         <div className="container mx-auto max-w-6xl text-center">
           <p className="text-gray-400">
-            © 2024 Alex Johnson. Built with passion and lots of coffee ☕
+            © 2024 Alex Johnson. Feito com paixão e muito café ☕
           </p>
         </div>
       </footer>
