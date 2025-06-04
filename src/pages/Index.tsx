@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Mail, Phone, User, Code, Calendar, Check, Moon, Sun } from 'lucide-react';
-import emailjs from 'emailjs-com';
+import emailjs from '@emailjs/browser';
 
 const Index = () => {
   const [typedText, setTypedText] = useState('');
@@ -55,10 +55,21 @@ const Index = () => {
     
     console.log('Enviando formulário com dados:', formData);
 
-    emailjs.sendForm(
+    // Inicializar EmailJS se ainda não foi feito
+    emailjs.init('-vIhx_oE46aDFQPdF');
+
+    // Preparar os dados do template
+    const templateParams = {
+      from_name: formData.name,
+      from_email: formData.email,
+      message: formData.message,
+      to_name: 'Miquéias',
+    };
+
+    emailjs.send(
       'service_ceijgif',      
       'template_v5qxk53',     
-      e.target as HTMLFormElement,
+      templateParams,
       '-vIhx_oE46aDFQPdF'       
     )
     .then(() => {
@@ -78,6 +89,7 @@ const Index = () => {
     })
     .catch((error) => {
       console.error('Erro ao enviar mensagem:', error);
+      alert('Erro ao enviar mensagem. Tente novamente.');
     });
   };
 
