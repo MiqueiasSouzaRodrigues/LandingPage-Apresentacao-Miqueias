@@ -57,7 +57,7 @@ const Index = () => {
 
     emailjs.sendForm(
       'service_ceijgif',      
-      'template_v5qxk53',     
+      'template_3zn29ih',     
       e.target as HTMLFormElement,
       '-vIhx_oE46aDFQPdF'       
     )
