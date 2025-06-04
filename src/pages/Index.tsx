@@ -161,15 +161,28 @@ const Index = () => {
           <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div className="space-y-6">
               <div className="bg-gradient-to-r from-blue-100 to-purple-110 dark:from-blue-900/20 dark:to-purple-900/20 p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <div className="flex items-center mb-4">
-                  <Calendar className="text-blue-600 dark:text-blue-400 mr-3" size={24} />
-                  <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white">Estudos Atuais</h3>
-                </div>
-                <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">
-                  Bacharelado em Engenharia de Software na Faculdade de Tecnologia Infnet 
-                </p>
-                <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-2">2025 - 2029 (Previsão)</p>
-              </div>
+  <div className="flex items-center mb-4">
+    <Calendar className="text-blue-600 dark:text-blue-400 mr-3" size={24} />
+    <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white">Estudos Atuais</h3>
+  </div>
+  
+  {/* Curso 1 */}
+  <div className="mb-4">
+    <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">
+      Bacharelado em Engenharia de Software na Faculdade de Tecnologia (Infnet)
+    </p>
+    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">2025 - 2029 (Previsão)</p>
+  </div>
+
+  {/* Curso 2 */}
+  <div>
+    <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">
+      Curso de Fluência em Inglês com foco em conversação e compreensão oral. (WeLike)
+    </p>
+    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">2025 - 2027 (Previsão)</p>
+  </div>
+</div>
+
               
               <div className="bg-gradient-to-r from-green-100 to-blue-110 dark:from-green-900/20 dark:to-blue-900/20 p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
                 <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white mb-4">Principais Conquistas</h3>
