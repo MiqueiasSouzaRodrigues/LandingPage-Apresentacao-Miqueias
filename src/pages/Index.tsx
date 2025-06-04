@@ -1,5 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Mail, Phone, User, Code, Calendar, Check, Moon, Sun } from 'lucide-react';
+import emailjs from 'emailjs-com';
+
 
 const Index = () => {
   const [typedText, setTypedText] = useState('');
@@ -12,8 +14,8 @@ const Index = () => {
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
 
-  const fullText = "Alex Johnson";
-  const skills = ['JavaScript', 'HTML & CSS', 'React', 'Node.js', 'Python', 'Git & GitHub'];
+  const fullText = "Miquéias Rodrigues";
+  const skills = ['JavaScript.', 'HTML & CSS.', 'React.', 'Node.js.', 'Python.', 'Git & GitHub.'];
 
   // Dark mode effect
   useEffect(() => {
@@ -49,15 +51,34 @@ const Index = () => {
     });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    console.log('Form submitted:', formData);
+const handleSubmit = (e: React.FormEvent) => {
+  e.preventDefault();
+
+  emailjs.sendForm(
+    'service_ceijgif',      // ex: 'service_xxxxx'
+    'template_v5qxk53',     // ex: 'template_abcde'
+    e.target as HTMLFormElement,
+    '-vIhx_oE46aDFQPdF'       // ex: 'YvV7xxxxAqj9F'
+  )
+  .then(() => {
+    console.log('Mensagem enviada!');
     setIsSubmitted(true);
+   const [formData, setFormData] = useState({
+  name: '',
+  email: '',
+  message: '',
+  title: '' // novo campo
+});
+
+
     setTimeout(() => {
       setIsSubmitted(false);
-      setFormData({ name: '', email: '', message: '' });
     }, 3000);
-  };
+  })
+  .catch((error) => {
+    console.error('Erro ao enviar:', error);
+  });
+};
 
   const toggleDarkMode = () => {
     setIsDarkMode(!isDarkMode);
@@ -112,18 +133,13 @@ const Index = () => {
               {/* Espaço para foto */}
               <div className="w-80 h-80 bg-gradient-to-br from-blue-400 to-purple-500 dark:from-blue-500 dark:to-purple-600 rounded-full flex items-center justify-center shadow-2xl hover:scale-105 transition-transform duration-300 overflow-hidden">
                 {/* Placeholder para foto - substitua o src pela sua foto */}
-                <div className="w-full h-full bg-gray-200 dark:bg-gray-700 rounded-full flex items-center justify-center">
-                  <span className="text-gray-500 dark:text-gray-400 text-center px-4">
-                    Adicione sua foto aqui
-                  </span>
-                </div>
-                {/* Caso queira usar uma foto, descomente e ajuste o src:
+                {
                 <img 
                   src="/sua-foto.jpg" 
-                  alt="Alex Johnson" 
+                  alt="Miquéias Rodrigues" 
                   className="w-full h-full object-cover rounded-full"
                 />
-                */}
+                }
               </div>
               <div className="absolute -bottom-4 -right-4 bg-white dark:bg-gray-800 rounded-full p-4 shadow-lg animate-bounce">
                 <Code size={32} className="text-blue-600 dark:text-blue-400" />
@@ -147,24 +163,24 @@ const Index = () => {
                   <h3 className="text-xl font-semibold text-gray-900 dark:text-white">Estudos Atuais</h3>
                 </div>
                 <p className="text-gray-700 dark:text-gray-300 leading-relaxed">
-                  Bacharelado em Engenharia de Software na Universidade de Tecnologia
+                  Bacharelado em Engenharia de Software na Faculdade de Tecnologia Infnet 
                 </p>
-                <p className="text-sm text-gray-500 dark:text-gray-400 mt-2">2022 - 2026 (Previsão)</p>
+                <p className="text-sm text-gray-500 dark:text-gray-400 mt-2">2025 - 2029 (Previsão)</p>
               </div>
               <div className="bg-gradient-to-r from-green-50 to-blue-50 dark:from-green-900/20 dark:to-blue-900/20 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">Principais Conquistas</h3>
                 <ul className="space-y-2 text-gray-700 dark:text-gray-300">
                   <li className="flex items-center">
                     <Check className="text-green-600 dark:text-green-400 mr-2" size={16} />
-                    Lista de Honra por Excelência Acadêmica
+                    Participante da Olimpíada de Astronomia e Astronáutica
                   </li>
                   <li className="flex items-center">
                     <Check className="text-green-600 dark:text-green-400 mr-2" size={16} />
-                    Presidente do Clube de Programação
+                    Águia 2 no CS:GO – trabalho em equipe e raciocínio rápido 🦅
                   </li>
                   <li className="flex items-center">
                     <Check className="text-green-600 dark:text-green-400 mr-2" size={16} />
-                    Vencedor do Hackathon 2023
+                    Conclusão do curso de Mecânica Industrial
                   </li>
                 </ul>
               </div>
@@ -205,9 +221,9 @@ const Index = () => {
               { name: 'JavaScript', level: 90, color: 'bg-yellow-500' },
               { name: 'HTML & CSS', level: 95, color: 'bg-orange-500' },
               { name: 'React', level: 85, color: 'bg-blue-500' },
-              { name: 'Node.js', level: 80, color: 'bg-green-500' },
-              { name: 'Python', level: 75, color: 'bg-purple-500' },
-              { name: 'Git & GitHub', level: 88, color: 'bg-gray-700' }
+              { name: 'Node.js', level: 60, color: 'bg-green-500' },
+              { name: 'Python', level: 45, color: 'bg-purple-500' },
+              { name: 'Git & GitHub', level: 68, color: 'bg-gray-700' }
             ].map((skill, index) => (
               <div 
                 key={index}
@@ -254,14 +270,14 @@ const Index = () => {
                   <Mail className="text-blue-600 dark:text-blue-400" size={24} />
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white">Email</p>
-                    <p className="text-gray-600 dark:text-gray-300">alex.johnson@email.com</p>
+                    <p className="text-gray-600 dark:text-gray-300">miqueias.pepisouza@gmail.com</p>
                   </div>
                 </div>
                 <div className="flex items-center space-x-4 p-4 bg-gray-50 dark:bg-gray-800 rounded-lg hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors duration-300">
                   <Phone className="text-blue-600 dark:text-blue-400" size={24} />
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white">Telefone</p>
-                    <p className="text-gray-600 dark:text-gray-300">+55 (11) 99999-9999</p>
+                    <p className="text-gray-600 dark:text-gray-300">+55 (62) 99208-7765</p>
                   </div>
                 </div>
               </div>
@@ -334,7 +350,7 @@ const Index = () => {
       <footer className="bg-gray-900 dark:bg-black text-white py-8 px-4 transition-colors duration-300">
         <div className="container mx-auto max-w-6xl text-center">
           <p className="text-gray-400">
-            © 2024 Alex Johnson. Feito com paixão e muito café ☕
+            © 2025 Miqueias Rodrigues. Feito com paixão e muito café ☕
           </p>
         </div>
       </footer>
