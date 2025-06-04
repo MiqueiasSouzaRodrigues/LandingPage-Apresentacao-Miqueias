@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Mail, Phone, User, Code, Calendar, Check, Moon, Sun } from 'lucide-react';
 import emailjs from 'emailjs-com';
 
-
 const Index = () => {
   const [typedText, setTypedText] = useState('');
   const [currentSkill, setCurrentSkill] = useState(0);
@@ -51,34 +50,36 @@ const Index = () => {
     });
   };
 
-const handleSubmit = (e: React.FormEvent) => {
-  e.preventDefault();
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    
+    console.log('Enviando formulário com dados:', formData);
 
-  emailjs.sendForm(
-    'service_ceijgif',      // ex: 'service_xxxxx'
-    'template_v5qxk53',     // ex: 'template_abcde'
-    e.target as HTMLFormElement,
-    '-vIhx_oE46aDFQPdF'       // ex: 'YvV7xxxxAqj9F'
-  )
-  .then(() => {
-    console.log('Mensagem enviada!');
-    setIsSubmitted(true);
-   const [formData, setFormData] = useState({
-  name: '',
-  email: '',
-  message: '',
-  title: '' // novo campo
-});
+    emailjs.sendForm(
+      'service_ceijgif',      
+      'template_v5qxk53',     
+      e.target as HTMLFormElement,
+      '-vIhx_oE46aDFQPdF'       
+    )
+    .then(() => {
+      console.log('Mensagem enviada com sucesso!');
+      setIsSubmitted(true);
+      
+      // Reset form data after successful submission
+      setFormData({
+        name: '',
+        email: '',
+        message: ''
+      });
 
-
-    setTimeout(() => {
-      setIsSubmitted(false);
-    }, 3000);
-  })
-  .catch((error) => {
-    console.error('Erro ao enviar:', error);
-  });
-};
+      setTimeout(() => {
+        setIsSubmitted(false);
+      }, 3000);
+    })
+    .catch((error) => {
+      console.error('Erro ao enviar mensagem:', error);
+    });
+  };
 
   const toggleDarkMode = () => {
     setIsDarkMode(!isDarkMode);
