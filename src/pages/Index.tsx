@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Mail, Phone, User, Code, Calendar, Check, Moon, Sun } from 'lucide-react';
-import emailjs from '@emailjs/browser';
+import emailjs from 'emailjs-com';
 
 const Index = () => {
   const [typedText, setTypedText] = useState('');
@@ -55,23 +55,12 @@ const Index = () => {
     
     console.log('Enviando formulário com dados:', formData);
 
-    // Inicializar EmailJS se ainda não foi feito
-    emailjs.init('-vIhx_oE46aDFQPdF');
-
-    // Preparar os dados do template
-    const templateParams = {
-      from_name: formData.name,
-      from_email: formData.email,
-      message: formData.message,
-      to_name: 'Miquéias',
-    };
-
-    emailjs.send(
+    emailjs.sendForm(
       'service_ceijgif',      
-      'template_v5qxk53',     
-      templateParams,
+      'template_nhux2gj',     
+      e.target as HTMLFormElement,
       '-vIhx_oE46aDFQPdF'       
-    )
+    ) 
     .then(() => {
       console.log('Mensagem enviada com sucesso!');
       setIsSubmitted(true);
@@ -89,7 +78,6 @@ const Index = () => {
     })
     .catch((error) => {
       console.error('Erro ao enviar mensagem:', error);
-      alert('Erro ao enviar mensagem. Tente novamente.');
     });
   };
 
@@ -170,7 +158,7 @@ const Index = () => {
           </h2>
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
-              <div className="bg-gradient-to-r from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+              <div className="bg-gradient-to-r from-blue-100 to-purple-110 dark:from-blue-900/20 dark:to-purple-900/20 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
                 <div className="flex items-center mb-4">
                   <Calendar className="text-blue-600 dark:text-blue-400 mr-3" size={24} />
                   <h3 className="text-xl font-semibold text-gray-900 dark:text-white">Estudos Atuais</h3>
@@ -180,7 +168,8 @@ const Index = () => {
                 </p>
                 <p className="text-sm text-gray-500 dark:text-gray-400 mt-2">2025 - 2029 (Previsão)</p>
               </div>
-              <div className="bg-gradient-to-r from-green-50 to-blue-50 dark:from-green-900/20 dark:to-blue-900/20 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+              
+              <div className="bg-gradient-to-r from-green-100 to-blue-110 dark:from-green-900/20 dark:to-blue-900/20 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">Principais Conquistas</h3>
                 <ul className="space-y-2 text-gray-700 dark:text-gray-300">
                   <li className="flex items-center">
