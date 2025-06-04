@@ -67,7 +67,7 @@ const Index = () => {
       to_name: 'Miquéias'
     };
 
-    send('service_ceijgif', 'template_v5qxk53', templateParams)
+    send('service_ceijgif', 'template_nhux2gj', templateParams)
       .then(() => {
         console.log('Mensagem enviada com sucesso!');
         setIsSubmitted(true);
