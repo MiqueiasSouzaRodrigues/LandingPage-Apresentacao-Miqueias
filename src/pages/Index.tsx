@@ -179,7 +179,7 @@ const Index = () => {
     <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">
       Curso de Fluência em Inglês com foco em conversação e compreensão oral. (WeLike)
     </p>
-    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">2025 - 2027 (Previsão)</p>
+    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">2025 - 2027 (Previsão) </p>
   </div>
 </div>
 
