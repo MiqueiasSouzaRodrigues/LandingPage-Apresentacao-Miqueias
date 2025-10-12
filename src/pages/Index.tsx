@@ -13,8 +13,8 @@ const Index = () => {
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
 
-  const fullText = "Sites Profissionais";
-  const skills = ['Landing Pages.', 'E-commerce.', 'Portfólios.', 'Sites Corporativos.', 'Blogs.', 'Aplicações Web.'];
+  const fullText = "Miquéias Rodrigues";
+  const skills = ['JavaScript.', 'HTML & CSS.', 'React.', 'Node.js.', 'Python.', 'Git & GitHub.'];
 
   // Initialize EmailJS
   useEffect(() => {
@@ -100,21 +100,21 @@ const Index = () => {
           <div className="text-center lg:text-left space-y-4 md:space-y-6 animate-fade-in">
             <div className="space-y-2">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white leading-tight">
-                Criamos{' '}
+                Olá, eu sou{' '}
                 <span className="text-blue-600 dark:text-blue-400 relative">
                   {typedText}
                   <span className="animate-pulse">|</span>
                 </span>
               </h1>
-              <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300">Para Seu Negócio Crescer</p>
+              <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300">21 anos</p>
             </div>
             <div className="space-y-3 md:space-y-4">
               <p className="text-xl md:text-2xl text-gray-700 dark:text-gray-200 font-medium">
-                Desenvolvimento Web Moderno e Responsivo
+                Estudante de Engenharia de Software
               </p>
               <p className="text-base md:text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-                Transformamos sua ideia em realidade digital com sites rápidos, seguros e otimizados.
-                Especializados em{' '}
+                Apaixonado por criar soluções inovadoras e aprender tecnologias de ponta.
+                Atualmente me especializando em{' '}
                 <span className="font-semibold text-blue-600 dark:text-blue-400 transition-all duration-500">
                   {skills[currentSkill]}
                 </span>
@@ -125,20 +125,24 @@ const Index = () => {
                 href="#contact" 
                 className="bg-blue-600 dark:bg-blue-500 text-white px-6 md:px-8 py-3 rounded-lg font-medium hover:bg-blue-700 dark:hover:bg-blue-600 transition-all duration-300 hover:scale-105 hover:shadow-lg text-center"
               >
-                Solicitar Orçamento
+                Entre em Contato
               </a>
               <a 
                 href="#about" 
                 className="border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 px-6 md:px-8 py-3 rounded-lg font-medium hover:border-blue-600 dark:hover:border-blue-400 hover:text-blue-600 dark:hover:text-blue-400 transition-all duration-300 text-center"
               >
-                Nossos Serviços
+                Saiba Mais
               </a>
             </div>
           </div>
           <div className="flex justify-center lg:justify-end mt-8 lg:mt-0">
             <div className="relative">
-              <div className="w-64 h-64 md:w-80 md:h-80 bg-gradient-to-br from-blue-400 to-purple-500 dark:from-blue-500 dark:to-purple-600 rounded-full flex items-center justify-center shadow-2xl hover:scale-105 transition-transform duration-300">
-                <Code size={120} className="text-white md:w-40 md:h-40" />
+              <div className="w-64 h-64 md:w-80 md:h-80 bg-gradient-to-br from-blue-400 to-purple-500 dark:from-blue-500 dark:to-purple-600 rounded-full flex items-center justify-center shadow-2xl hover:scale-105 transition-transform duration-300 overflow-hidden">
+                <img 
+                  src="/sua-foto.jpg" 
+                  alt="Miquéias Rodrigues" 
+                  className="w-full h-full object-cover rounded-full"
+                />
               </div>
               <div className="absolute -bottom-4 -right-4 bg-white dark:bg-gray-800 rounded-full p-3 md:p-4 shadow-lg animate-bounce">
                 <Code size={24} className="text-blue-600 dark:text-blue-400 md:w-8 md:h-8" />
@@ -152,60 +156,62 @@ const Index = () => {
       <section id="about" className="py-16 md:py-20 px-4 bg-white dark:bg-gray-900 transition-colors duration-300">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 md:mb-16 text-gray-900 dark:text-white">
-            Nossos Serviços
+            Formação Acadêmica
           </h2>
           <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div className="space-y-6">
               <div className="bg-gradient-to-r from-blue-100 to-purple-110 dark:from-blue-900/20 dark:to-purple-900/20 p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
   <div className="flex items-center mb-4">
-    <Code className="text-blue-600 dark:text-blue-400 mr-3" size={24} />
-    <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white">Desenvolvimento Completo</h3>
+    <Calendar className="text-blue-600 dark:text-blue-400 mr-3" size={24} />
+    <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white">Estudos Atuais</h3>
   </div>
   
+  {/* Curso 1 */}
   <div className="mb-4">
     <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">
-      Sites institucionais, landing pages e portfólios profissionais com design moderno e responsivo.
+      Bacharelado em Engenharia de Software na Faculdade de Tecnologia (Infnet)
     </p>
-    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">A partir de R$ 1.500</p>
+    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">2025 - 2029 (Previsão)</p>
   </div>
 
+  {/* Curso 2 */}
   <div>
     <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">
-      E-commerce completo com sistema de pagamento integrado e painel administrativo.
+      Curso de Fluência em Inglês com foco em conversação e compreensão oral. (WeLike)
     </p>
-    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">A partir de R$ 3.500</p>
+    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">2025 - 2027 (Previsão) </p>
   </div>
 </div>
 
               
               <div className="bg-gradient-to-r from-green-100 to-blue-110 dark:from-green-900/20 dark:to-blue-900/20 p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white mb-4">Diferenciais</h3>
+                <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white mb-4">Principais Conquistas</h3>
                 <ul className="space-y-2 text-gray-700 dark:text-gray-300 text-sm md:text-base">
                   <li className="flex items-center">
                     <Check className="text-green-600 dark:text-green-400 mr-2 flex-shrink-0" size={16} />
-                    Design Responsivo para todos os dispositivos
+                    Participante da Olimpíada de Astronomia e Astronáutica
                   </li>
                   <li className="flex items-center">
                     <Check className="text-green-600 dark:text-green-400 mr-2 flex-shrink-0" size={16} />
-                    Otimização para motores de busca (SEO)
+                    Águia 2 no CS:GO – trabalho em equipe e raciocínio rápido 🦅
                   </li>
                   <li className="flex items-center">
                     <Check className="text-green-600 dark:text-green-400 mr-2 flex-shrink-0" size={16} />
-                    Suporte técnico e manutenção inclusa
+                    Conclusão do curso de Mecânica Industrial
                   </li>
                 </ul>
               </div>
             </div>
             <div className="space-y-6">
-              <h3 className="text-xl md:text-2xl font-semibold text-gray-900 dark:text-white mb-6">Recursos Incluídos</h3>
+              <h3 className="text-xl md:text-2xl font-semibold text-gray-900 dark:text-white mb-6">Disciplinas Principais</h3>
               <div className="grid grid-cols-1 gap-4">
                 {[
-                  'Hospedagem e Domínio',
-                  'Certificado SSL (HTTPS)',
-                  'Integração com Redes Sociais',
-                  'Formulário de Contato',
-                  'Google Analytics',
-                  'Modo Claro e Escuro'
+                  'Estruturas de Dados e Algoritmos',
+                  'Programação Orientada a Objetos',
+                  'Sistemas de Gerenciamento de Banco de Dados',
+                  'Princípios de Engenharia de Software',
+                  'Tecnologias de Desenvolvimento Web',
+                  'Redes de Computadores'
                 ].map((subject, index) => (
                   <div 
                     key={index}
@@ -225,7 +231,7 @@ const Index = () => {
       <section className="py-16 md:py-20 px-4 bg-gradient-to-br from-gray-50 to-blue-50 dark:from-gray-800 dark:to-gray-700 transition-colors duration-300">
         <div className="container mx-auto max-w-6xl">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 md:mb-16 text-gray-900 dark:text-white">
-            Tecnologias Utilizadas
+            Habilidades Técnicas
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {[
@@ -263,17 +269,17 @@ const Index = () => {
       <section id="contact" className="py-16 md:py-20 px-4 bg-white dark:bg-gray-900 transition-colors duration-300">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 md:mb-16 text-gray-900 dark:text-white">
-            Solicite um Orçamento
+            Entre em Contato
           </h2>
           <div className="grid md:grid-cols-2 gap-8 md:gap-12">
             <div className="space-y-6 md:space-y-8">
               <div>
                 <h3 className="text-xl md:text-2xl font-semibold text-gray-900 dark:text-white mb-4 md:mb-6">
-                  Fale Conosco
+                  Vamos Nos Conectar
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-6 md:mb-8 text-sm md:text-base">
-                  Tem um projeto em mente? Entre em contato e receba um orçamento personalizado 
-                  sem compromisso. Responderemos em até 24 horas.
+                  Estou sempre animado para discutir novas oportunidades, colaborar em projetos 
+                  ou simplesmente conversar sobre tecnologia e desenvolvimento de software.
                 </p>
               </div>
               <div className="space-y-4">
@@ -327,7 +333,7 @@ const Index = () => {
                 </div>
                 <div>
                   <label htmlFor="message" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
-                    Descreva seu Projeto
+                    Mensagem
                   </label>
                   <textarea
                     id="message"
@@ -337,7 +343,7 @@ const Index = () => {
                     required
                     rows={4}
                     className="w-full px-3 md:px-4 py-2 md:py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400 focus:border-transparent transition-all duration-300 resize-none bg-white dark:bg-gray-800 text-gray-900 dark:text-white text-sm md:text-base"
-                    placeholder="Conte-nos sobre o site que você precisa..."
+                    placeholder="Conte-me sobre seu projeto ou apenas diga olá!"
                   ></textarea>
                 </div>
                 <button
@@ -349,7 +355,7 @@ const Index = () => {
                       : 'bg-blue-600 dark:bg-blue-500 text-white hover:bg-blue-700 dark:hover:bg-blue-600 hover:scale-105'
                   }`}
                 >
-                  {isSubmitted ? 'Orçamento Solicitado!' : 'Solicitar Orçamento'}
+                  {isSubmitted ? 'Mensagem Enviada!' : 'Enviar Mensagem'}
                 </button>
               </form>
             </div>
@@ -361,7 +367,7 @@ const Index = () => {
       <footer className="bg-gray-900 dark:bg-black text-white py-6 md:py-8 px-4 transition-colors duration-300">
         <div className="container mx-auto max-w-6xl text-center">
           <p className="text-gray-400 text-sm md:text-base">
-            © 2025 WebDev Pro. Transformando ideias em sites profissionais 🚀
+            © 2025 Miqueias Rodrigues. Feito com paixão e muito café ☕
           </p>
         </div>
       </footer>
