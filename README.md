@@ -1,73 +1,67 @@
-# Welcome to your Lovable project
+<div align="center">
+  <br />
+  <a href="https://preview--code-canvas-intro.lovable.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Demo-Code_Canvas-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo Badge"/>
+  </a>
+  <br />
 
-## Project info
+  <h1 align="center">🎨Landing page - Apresentação </h1>
 
-**URL**: https://lovable.dev/projects/75871498-2bee-407d-848a-d8a518cc5687
+  <p align="center">
+    Onde a lógica encontra o design. <br />
+    Uma apresentação digital interativa focada em <b>Experiência do Usuário (UX)</b> e <b>Visual Storytelling</b>.
+  </p>
 
-## How can I edit this code?
+  <div align="center">
+    <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
+    <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
+    <img src="https://img.shields.io/badge/framer_motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+    <img src="https://img.shields.io/badge/ui_design-PK?style=for-the-badge&logo=figma&logoColor=white&color=F24E1E" alt="UI Design" />
+  </div>
+</div>
 
-There are several ways of editing your application.
+<br />
 
-**Use Lovable**
+## 🖌️ Sobre o Projeto
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/75871498-2bee-407d-848a-d8a518cc5687) and start prompting.
+O **Code Canvas** foi concebido como um hub digital para demonstrar habilidades de frontend de alto nível. Diferente de dashboards administrativos, este projeto foca na **estética e na fluidez**.
 
-Changes made via Lovable will be committed automatically to this repo.
+Ele utiliza uma arquitetura baseada em componentes modernos para criar uma navegação imersiva, servindo como base para portfólios criativos ou apresentações de serviços de desenvolvimento (Freelance/Contractor).
 
-**Use your preferred IDE**
+### ✨ Experiência Visual (Frontend)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+* **💎 Glassmorphism & Modern UI:** Utilização de sombras sutis, blur e transparências para um visual contemporâneo.
+* **🎭 Animações de Entrada:** Elementos que surgem na tela (Fade-in/Slide-up) utilizando *Framer Motion*.
+* **📱 Mobile First:** Design responsivo que mantém a elegância em qualquer dispositivo.
+* **⚡ Tipografia & Espaçamento:** Atenção minuciosa ao ritmo vertical e hierarquia visual.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+---
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 🛠️ Tecnologias e Bibliotecas
 
-# Step 3: Install the necessary dependencies.
-npm i
+Este projeto explora o poder do ecossistema React moderno:
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+* **[React](https://reactjs.org/)**: Core da aplicação.
+* **[Tailwind CSS](https://tailwindcss.com/)**: Estilização atômica para agilidade e consistência.
+* **[Framer Motion](https://www.framer.com/motion/)**: Biblioteca para gestos e animações complexas.
+* **[Lucide React](https://lucide.dev/)**: Ícones leves e consistentes.
+* **[Vite](https://vitejs.dev/)**: Tooling de nova geração para build ultra-rápido.
+
+---
+
+## 🚀 Como executar localmente
+
+Se você quiser explorar o código ou usar como base para seu próprio portfólio:
+
+```bash
+# 1. Clone o repositório
+git clone <SEU_LINK_DO_GIT_AQUI>
+
+# 2. Instale as dependências
+npm install
+
+# 3. Inicie o ambiente de desenvolvimento
 npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/75871498-2bee-407d-848a-d8a518cc5687) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
