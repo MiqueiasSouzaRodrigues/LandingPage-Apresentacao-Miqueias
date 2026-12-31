@@ -14,7 +14,7 @@ const Index = () => {
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   const fullText = "Miquéias Rodrigues";
-  const skills = ['JavaScript.', 'HTML & CSS.', 'React.', 'Node.js.', 'Python.', 'Git & GitHub.'];
+  const skills = ['C# e .NET.', 'React e TypeScript.', 'APIs e integrações.', 'SQL.', 'IA e automação.'];
 
   // Initialize EmailJS
   useEffect(() => {
@@ -58,7 +58,7 @@ const Index = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     
-    console.log('Enviando formulário com dados:', formData);
+    // Não registrar os dados enviados por visitantes no console.
 
     const templateParams = {
       from_name: formData.name,
@@ -106,15 +106,15 @@ const Index = () => {
                   <span className="animate-pulse">|</span>
                 </span>
               </h1>
-              <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300">21 anos</p>
+              <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300">Anápolis, Goiás · Brasil</p>
             </div>
             <div className="space-y-3 md:space-y-4">
               <p className="text-xl md:text-2xl text-gray-700 dark:text-gray-200 font-medium">
-                Estudante de Engenharia de Software
+                Desenvolvedor Full Stack
               </p>
               <p className="text-base md:text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-                Apaixonado por criar soluções inovadoras e aprender tecnologias de ponta.
-                Atualmente me especializando em{' '}
+                Atuo na evolução de aplicações web, integrações e regras de negócio.
+                Trabalho e estudo tecnologias como{' '}
                 <span className="font-semibold text-blue-600 dark:text-blue-400 transition-all duration-500">
                   {skills[currentSkill]}
                 </span>
@@ -156,62 +156,62 @@ const Index = () => {
       <section id="about" className="py-16 md:py-20 px-4 bg-white dark:bg-gray-900 transition-colors duration-300">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 md:mb-16 text-gray-900 dark:text-white">
-            Formação Acadêmica
+            Experiência e formação
           </h2>
           <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div className="space-y-6">
               <div className="bg-gradient-to-r from-blue-100 to-purple-110 dark:from-blue-900/20 dark:to-purple-900/20 p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
   <div className="flex items-center mb-4">
     <Calendar className="text-blue-600 dark:text-blue-400 mr-3" size={24} />
-    <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white">Estudos Atuais</h3>
+    <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white">Experiência profissional</h3>
   </div>
   
-  {/* Curso 1 */}
   <div className="mb-4">
-    <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">
-      Bacharelado em Engenharia de Software na Faculdade de Tecnologia (Infnet)
-    </p>
-    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">2025 - 2029 (Previsão)</p>
+    <p className="font-semibold text-gray-900 dark:text-white">Wooba · Desenvolvedor Full Stack Júnior</p>
+    <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">ago. 2026 – atual</p>
+    <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base mt-2">C#/.NET, React, APIs, integrações, regras de negócio e investigação de falhas.</p>
   </div>
-
-  {/* Curso 2 */}
+  <div className="mb-4">
+    <p className="font-semibold text-gray-900 dark:text-white">Wooba · Desenvolvedor Trainee Backend</p>
+    <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">abr. – ago. 2026</p>
+    <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">Manutenção e evolução de sistemas .NET, análise de fluxos e integrações.</p>
+  </div>
   <div>
-    <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">
-      Curso de Fluência em Inglês com foco em conversação e compreensão oral. (WeLike)
-    </p>
-    <p className="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-1">2025 - 2027 (Previsão) </p>
+    <p className="font-semibold text-gray-900 dark:text-white">MYCLOSE Community · Estágio Frontend</p>
+    <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">set. 2025 – abr. 2026</p>
+    <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-sm md:text-base">Vue, Nuxt e TypeScript; desenvolvimento e manutenção de interfaces.</p>
   </div>
 </div>
 
               
               <div className="bg-gradient-to-r from-green-100 to-blue-110 dark:from-green-900/20 dark:to-blue-900/20 p-6 md:p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white mb-4">Principais Conquistas</h3>
+                <h3 className="text-lg md:text-xl font-semibold text-gray-900 dark:text-white mb-4">Formação e desenvolvimento contínuo</h3>
                 <ul className="space-y-2 text-gray-700 dark:text-gray-300 text-sm md:text-base">
                   <li className="flex items-center">
                     <Check className="text-green-600 dark:text-green-400 mr-2 flex-shrink-0" size={16} />
-                    Participante da Olimpíada de Astronomia e Astronáutica
+                    Estudos em Engenharia de Software · Instituto Infnet
                   </li>
                   <li className="flex items-center">
                     <Check className="text-green-600 dark:text-green-400 mr-2 flex-shrink-0" size={16} />
-                    Águia 2 no CS:GO – trabalho em equipe e raciocínio rápido 🦅
+                    Estudos de inglês com foco em conversação
                   </li>
                   <li className="flex items-center">
                     <Check className="text-green-600 dark:text-green-400 mr-2 flex-shrink-0" size={16} />
-                    Conclusão do curso de Mecânica Industrial
+                    Certificação em princípios de inteligência artificial · Instituto Infnet
                   </li>
                 </ul>
               </div>
             </div>
             <div className="space-y-6">
-              <h3 className="text-xl md:text-2xl font-semibold text-gray-900 dark:text-white mb-6">Disciplinas Principais</h3>
+              <h3 className="text-xl md:text-2xl font-semibold text-gray-900 dark:text-white mb-6">Áreas de interesse</h3>
               <div className="grid grid-cols-1 gap-4">
                 {[
                   'Estruturas de Dados e Algoritmos',
                   'Programação Orientada a Objetos',
                   'Sistemas de Gerenciamento de Banco de Dados',
                   'Princípios de Engenharia de Software',
-                  'Tecnologias de Desenvolvimento Web',
-                  'Redes de Computadores'
+                  'APIs e Integrações',
+                  'Inteligência Artificial Aplicada'
                 ].map((subject, index) => (
                   <div 
                     key={index}
@@ -235,30 +235,16 @@ const Index = () => {
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {[
-              { name: 'JavaScript', level: 90, color: 'bg-yellow-500' },
-              { name: 'HTML & CSS', level: 95, color: 'bg-orange-500' },
-              { name: 'React', level: 85, color: 'bg-blue-500' },
-              { name: 'Node.js', level: 60, color: 'bg-green-500' },
-              { name: 'Python', level: 45, color: 'bg-purple-500' },
-              { name: 'Git & GitHub', level: 68, color: 'bg-gray-700' }
-            ].map((skill, index) => (
-              <div 
-                key={index}
-                className="bg-white dark:bg-gray-800 p-5 md:p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
-              >
-                <div className="flex items-center justify-between mb-3">
-                  <h3 className="font-semibold text-gray-900 dark:text-white text-sm md:text-base">{skill.name}</h3>
-                  <span className="text-xs md:text-sm text-gray-600 dark:text-gray-400">{skill.level}%</span>
-                </div>
-                <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2 md:h-3">
-                  <div 
-                    className={`${skill.color} h-2 md:h-3 rounded-full transition-all duration-1000 ease-out`}
-                    style={{ 
-                      width: `${skill.level}%`,
-                      animationDelay: `${index * 200}ms`
-                    }}
-                  ></div>
-                </div>
+              { name: 'C# / .NET', detail: 'Backend e regras de negócio' },
+              { name: 'React / TypeScript', detail: 'Interfaces e componentes' },
+              { name: 'APIs e integrações', detail: 'Contratos, estados e tratamento de falhas' },
+              { name: 'SQL', detail: 'Consulta e validação de dados relacionais' },
+              { name: 'Python', detail: 'Experimentos, automação e dados' },
+              { name: 'Git / GitHub', detail: 'Versionamento e colaboração' }
+            ].map((skill) => (
+              <div key={skill.name} className="bg-white dark:bg-gray-800 p-5 md:p-6 rounded-xl shadow-lg">
+                <h3 className="font-semibold text-gray-900 dark:text-white">{skill.name}</h3>
+                <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">{skill.detail}</p>
               </div>
             ))}
           </div>
@@ -278,11 +264,12 @@ const Index = () => {
                   Vamos Nos Conectar
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-6 md:mb-8 text-sm md:text-base">
-                  Estou sempre animado para discutir novas oportunidades, colaborar em projetos 
-                  ou simplesmente conversar sobre tecnologia e desenvolvimento de software.
+                  Gosto de conversar sobre desenvolvimento de software, experimentos técnicos e inteligência artificial aplicada.
                 </p>
               </div>
               <div className="space-y-4">
+                <a href="https://www.linkedin.com/in/miqueias-rodrigues-82b999339/" className="block text-blue-600 dark:text-blue-400 underline">LinkedIn</a>
+                <a href="https://github.com/MiqueiasSouzaRodrigues" className="block text-blue-600 dark:text-blue-400 underline">GitHub</a>
                 <div className="flex items-center space-x-4 p-3 md:p-4 bg-gray-50 dark:bg-gray-800 rounded-lg hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors duration-300">
                   <Mail className="text-blue-600 dark:text-blue-400 flex-shrink-0" size={20} />
                   <div className="min-w-0">
@@ -367,7 +354,7 @@ const Index = () => {
       <footer className="bg-gray-900 dark:bg-black text-white py-6 md:py-8 px-4 transition-colors duration-300">
         <div className="container mx-auto max-w-6xl text-center">
           <p className="text-gray-400 text-sm md:text-base">
-            © 2025 Miqueias Rodrigues. Feito com paixão e muito café ☕
+            © 2026 Miqueias Rodrigues. Feito com paixão e muito café ☕
           </p>
         </div>
       </footer>
